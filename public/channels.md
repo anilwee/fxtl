@@ -389,4 +389,4 @@ The EPG XML file is available at:
 
 
 ---
-*Last updated: 2026-12-01 04:16 UTC*
+*Last updated: 2026-12-02 12:00 UTC*
