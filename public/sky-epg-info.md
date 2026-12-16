@@ -3,7 +3,7 @@
 *This EPG (Electronic Program Guide) is automatically updated from epgshare01.online*
 
 ## Last Updated
-- **Date:** 2026-12-15 11:03 UTC
+- **Date:** 2026-12-16 06:50 UTC
 - **Source:** https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz
 
 ## EPG Statistics
@@ -11,9 +11,9 @@
 | Metric | Value |
 |--------|-------|
 | Total Channels | 487 |
-| Total Programmes | 42210 |
-| Sky Sports Channels | 519 |
-| Sky Cinema Channels | 60 |
+| Total Programmes | 41619 |
+| Sky Sports Channels | 487 |
+| Sky Cinema Channels | 47 |
 | Channel Names Cleaned | 50 |
 | File Size | 21M |
 
