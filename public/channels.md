@@ -351,7 +351,6 @@
 | SBSWorldMoviesMelbourne.au | SBS World Movies Melbourne |
 | SBSWorldMoviesPerth.au | SBS World Movies Perth |
 | SBSWorldMoviesSydney.au | SBS World Movies Sydney |
-| SBSWorldWatch.au | SBS World Watch |
 | SKYRacing1.au | SKY Racing 1 |
 | SKYRacing2.au | SKY Racing 2 |
 | SonLife.au | SonLife |
@@ -379,9 +378,9 @@
 
 ## Summary
 
-- **Total channels:** 370
+- **Total channels:** 369
 - **Foxtel channels:** ~127
-- **Free-to-Air channels:** ~207
+- **Free-to-Air channels:** ~206
 
 ## EPG File
 
@@ -389,4 +388,4 @@ The EPG XML file is available at:
 
 
 ---
-*Last updated: 2026-12-22 20:03 UTC*
+*Last updated: 2026-12-23 07:57 UTC*
