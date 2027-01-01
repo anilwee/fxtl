@@ -191,150 +191,6 @@
 | Titans.nrlw | NRLW - Gold Coast Titans |
 | GoldCoastSuns.aflw | AFLW - Gold Coast Suns |
 | KayoMainEvent.au | Kayo Main Event |
-| ABCAdelaide.au | ABC Adelaide |
-| ABCKids_ABCTVPlusAdelaide.au | ABC Kids/ABC TV Plus Adelaide |
-| ABCMeAdelaide.au | ABC ME Adelaide |
-| ABCNewsAdelaide.au | ABC News Adelaide |
-| SBSAdelaide.au | SBS Adelaide |
-| SBSVicelandAdelaide.au | SBS Viceland Adelaide |
-| SBSFoodAdelaide.au | SBS Food Adelaide |
-| SBSWorldMoviesAdelaide.au | SBS World Movies Adelaide |
-| 7TWOAdelaide.au | 7TWO Adelaide |
-| 7mateAdelaide.au | 7mate Adelaide |
-| 7FlixAdelaide.au | 7Flix Adelaide |
-| 7BravoAdelaide.au | 7Bravo Adelaide |
-| 7Adelaide.au | 7 Adelaide |
-| 9GoAdelaide.au | 9Go! Adelaide |
-| 9LifeAdelaide.au | 9Life Adelaide |
-| 9GemAdelaide.au | 9Gem Adelaide |
-| Channel9Adelaide.au | Channel 9 Adelaide |
-| 9RushAdelaide.au | 9Rush |
-| Channel10Adelaide.au | Channel 10 Adelaide |
-| 10BOLDAdelaide.au | 10 BOLD Adelaide |
-| 10PeachAdelaide.au | 10 Peach Adelaide |
-| 10ShakeAdelaide.au | 10 Shake Adelaide |
-| ABCBrisbane.au | ABC Brisbane |
-| ABCKids_ABCTV PlusBrisbane.au | ABC Kids/ABC TV Plus |
-| ABCNewsBrisbane.au | ABC News Adelaide Adelaide Brisbane |
-| ABCMEBrisbane.au | ABC ME Brisbane |
-| SBSBrisbane.au | QLD-Brisbane SBS HD |
-| SBSVicelandBrisbane.au | QLD-Brisbane SBS Viceland |
-| SBSFoodBrisbane.au | QLD-Brisbane SBS Food QLD |
-| SBSWorldMoviesBrisbane.au | SBS World Movies Brisbane |
-| 7Brisbane.au | 7 Brisbane |
-| 7BravoBrisbane.au | 7Bravo Brisbane |
-| 7TWOBrisbane.au | 7TWO Brisbane |
-| 7mateBrisbane.au | 7mate Brisbane |
-| 7FlixBrisbane.au | 7Flix Brisbane |
-| Channel9Brisbane.au | Channel 9 Brisbane |
-| 9GoBrisbane.au | 9Go! Brisbane |
-| 9LifeBrisbane.au | 9Life Brisbane |
-| 9GemBrisbane.au | 9Gem Brisbane |
-| 9RushBrisbane.au | 9Rush |
-| 10Brisbane.au | 10 Brisbane |
-| 10BOLDBrisbane.au | 10 BOLD Brisbane |
-| 10PeachBrisbane.au | 10 Peach Brisbane |
-| 10ShakeBrisbane.au | 10 Shake Brisbane |
-| ABCTVCanberra.au | ABC TV Canberra |
-| ABCKids_ABC VPlusCanberra.au | ABC Kids/ABC TV Plus Canberra |
-| ABCNewsCanberra.au | ABC News Adelaide Adelaide Canberra |
-| ABCMECanberra.au | ABC ME Canberra |
-| SBSCanberra.au | SBS Canberra |
-| SBSVicelandCanberra.au | SBS Viceland Canberra |
-| SBSFoodCanberra.au | SBS Food Canberra |
-| SBSWorldMoviesCanberra.au | SBS World Movies Canberra |
-| 7Canberra.au | 7 Canberra |
-| 7BravoCanberra.au | 7Bravo Canberra |
-| 7TWOCanberra.au | 7TWO Canberra |
-| 7mateCanberra.au | 7mate Canberra |
-| 7flixCanberra.au | 7flix Canberra |
-| 9Canberra.au | 9 Canberra |
-| 9GEMCanberra.au | 9GEM Canberra |
-| 9GO!Canberra.au | 9GO Canberra |
-| 9LifeCanberra.au | 9Life Canberra |
-| WINBoldCanberra.au | WIN Bold Canberra |
-| WINPeachCanberra.au | WIN Peach Canberra |
-| ABCNewsDarwin.au | ABC News Adelaide Adelaide Darwin |
-| ABCDarwin.au | ABC Darwin |
-| ABCMEDarwin.au | ABC ME Darwin |
-| ABCKids_ABCTVPlusDarwin.au | ABC Kids/ABC TV Plus Darwin |
-| SBSDarwin.au | SBS Darwin |
-| SBSFoodDarwin.au | SBS Food Darwin |
-| SBSVicelandDarwin.au | SBS Viceland Darwin |
-| SBSWorldMoviesDarwin.au | SBS World Movies Darwin |
-| 7Darwin.au | 7 Darwin |
-| 7TWODarwin.au | 7TWO Darwin |
-| 7mateDarwin.au | 7mate Darwin |
-| 9Darwin.au | 9 Darwin |
-| 9GemDarwin.au | 9Gem Darwin |
-| 9GODarwin.au | 9GO! Darwin |
-| 9LifeDarwin.au | 9Life |
-| 10Darwin.au | 10 Darwin |
-| 10BOLDDarwin.au | 10 Bold Darwin |
-| 10PeachDarwin.au | 10 Peach Darwin |
-| ABCHobart.au | ABC Hobart |
-| ABCNewsHobart.au | ABC News Adelaide Adelaide Hobart |
-| ABCKids_ABCTVPlusHobart.au | ABC Kids/ABC TV Plus Hobart |
-| ABCMEHobart.au | ABC ME Hobart |
-| SBSHobart.au | SBS Hobart |
-| SBSFoodHobart.au | SBS Food Hobart |
-| SBSVicelandHobart.au | SBS Viceland Hobart |
-| SBSWorldMoviesHobart.au | SBS World Movies Hobart |
-| 7TWOHobart.au | 7TWO Hobart |
-| 7mateHobart.au | 7mate Hobart |
-| 9Hobart.au | 9 Hobart |
-| 9GEMHobart.au | 9GEM Hobart |
-| 9GO!Hobart.au | 9GO! Hobart |
-| 9LifeHobart.au | 9Life Hobart |
-| WINBOLDHobart.au | WIN BOLD Hobart |
-| WINPeachHobart.au | WIN Peach Hobart |
-| WINGOLDHobart.au | WIN GOLD Hobart |
-| ABCMelbourne.au | ABC Melbourne |
-| ABCKids_ABCTVPlusMelbourne.au | ABC Kids/ABC TV Plus Melbourne |
-| ABCMEMelbourne.au | ABC ME Melbourne |
-| ABCNewsMelbourne.au | ABC News Adelaide Adelaide Melbourne |
-| SBSMelbourne.au | SBS Melbourne |
-| SBSVicelandMelbourne.au | SBS Viceland Melbourne |
-| SBSFoodMelbourne.au | SBS Food Melbourne |
-| SBSWorldMoviesMelbourne.au | SBS World Movies Melbourne |
-| Channel7Melbourne.au | Channel 7 Melbourne |
-| Channel7BravoMelbourne.au | Channel 7 Bravo Melbourne |
-| 7TWOMelbourne.au | 7TWO Melbourne |
-| 7mateMelbourne.au | 7mate Melbourne |
-| 7FlixMelbourne.au | 7Flix Melbourne |
-| 9Melbourne.au | 9 Melbourne |
-| 9GoMelbourne.au | 9Go! Melbourne |
-| 9LifeMelbourne.au | 9Life Melbourne |
-| 9GemMelbourne.au | 9Gem Melbourne |
-| 9RushMelbourne.au | 9Rush Melbourne |
-| 10Melbourne.au | 10 Melbourne |
-| 10BOLDMelbourne.au | 10 BOLD Melbourne |
-| 10PeachMelbourne.au | 10 Peach Melbourne |
-| 10ShakeMelbourne.au | 10 Shake Melbourne |
-| RACINGcomMelbourne.au | RACING.COM Melbourne |
-| ABCTVPerth.au | ABC TV Perth |
-| ABCKids_ABCTVPlusPerth.au | ABC Kids/ABC TV Plus Perth |
-| ABCNewsPerth.au | ABC News Adelaide Adelaide Perth |
-| ABCMEPerth.au | ABC ME Perth |
-| SBSPerth.au | SBS Perth |
-| SBSVicelandPerth.au | SBS Viceland Perth |
-| SBSWorldMoviesPerth.au | SBS World Movies Perth |
-| SBSFoodPerth.au | SBS Food Perth |
-| 7Perth.au | 7 Perth |
-| 7BravoPerth.au | 7 Bravo Perth |
-| 7TWOPerth.au | 7TWO Perth |
-| 7matePerth.au | 7mate Perth |
-| 7FlixPerth.au | 7Flix Perth |
-| 9Perth.au | 9 Perth |
-| 9GoPerth.au | 9Go! Perth |
-| 9LifePerth.au | 9Life Perth |
-| 9GemPerth.au | 9Gem Perth |
-| 9RushPerth.au | 9Rush Perth |
-| 10Perth.au | 10 Perth |
-| 10BOLDPerth.au | 10 BOLD Perth |
-| 10PeachPerth.au | 10 Peach Perth |
-| 10ShakePerth.au | 10 Shake Perth |
-| RACINGcomPerth.au | RACING.COM Perth |
 | ABCSydney.au | ABC Sydney |
 | ABCKids_ABCTVPlusSydney.au | ABC Kids/ABC TV Plus Sydney |
 | ABCNewsSydney.au | ABC News Adelaide Adelaide Sydney |
@@ -380,9 +236,9 @@
 
 ## Summary
 
-- **Total channels:** 371
+- **Total channels:** 227
 - **Foxtel channels:** ~127
-- **Free-to-Air channels:** ~207
+- **Free-to-Air channels:** ~70
 
 ## EPG File
 
@@ -390,4 +246,4 @@ The EPG XML file is available at:
 
 
 ---
-*Last updated: 2027-01-01 08:57 UTC*
+*Last updated: 2027-01-01 21:03 UTC*
